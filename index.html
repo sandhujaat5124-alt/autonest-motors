@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="AutoNest Motors - buy certified used cars, sell your car for the best price, or trade in for an upgrade." />
+  <title>AutoNest Motors | Buy, Sell &amp; Trade Cars</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#home" class="logo">Auto<span>Nest</span> Motors</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+    <nav id="navLinks">
+      <a href="#cars">Cars</a>
+      <a href="#sell">Sell / Trade</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <h1>Buy, Sell &amp; Trade Cars with Confidence</h1>
+      <p>Inspected pre-owned cars, fair prices, and paperwork handled for you. Get an instant quote for your old car today.</p>
+      <div class="hero-btns">
+        <a href="#cars" class="btn">Browse Cars</a>
+        <a href="#sell" class="btn btn-outline">Sell Your Car</a>
+      </div>
+      <div class="stats">
+        <div><strong>1,200+</strong><span>Cars traded</span></div>
+        <div><strong>150-pt</strong><span>Inspection</span></div>
+        <div><strong>7 days</strong><span>Return policy</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cars">
+    <h2>Featured Cars</h2>
+    <p class="sub">Every car is inspected, serviced and verified before listing.</p>
+    <div class="filters" id="filters">
+      <button class="chip active" data-type="">All</button>
+      <button class="chip" data-type="Hatchback">Hatchback</button>
+      <button class="chip" data-type="Sedan">Sedan</button>
+      <button class="chip" data-type="SUV">SUV</button>
+    </div>
+    <div class="grid" id="carGrid"><p class="muted">Loading cars...</p></div>
+  </section>
+
+  <section class="section alt" id="how">
+    <h2>How It Works</h2>
+    <p class="sub">Trading a car should be simple.</p>
+    <div class="steps">
+      <div class="step"><span>1</span><h3>Tell us your car</h3><p>Share make, model, year and kilometres driven.</p></div>
+      <div class="step"><span>2</span><h3>Get a quote</h3><p>We inspect and give you a fair price within 24 hours.</p></div>
+      <div class="step"><span>3</span><h3>Trade or cash out</h3><p>Upgrade to another car or take the payment directly.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="sell">
+    <h2>Sell or Trade Your Car</h2>
+    <p class="sub">Fill in the details and our team will call you back.</p>
+    <form class="form" id="quoteForm" novalidate>
+      <div class="row">
+        <input name="name" placeholder="Your name" required />
+        <input name="phone" type="tel" placeholder="Phone number" required />
+      </div>
+      <input name="car" placeholder="Car make &amp; model" required />
+      <div class="row">
+        <input name="year" type="number" placeholder="Year" min="1990" required />
+        <select name="action" required>
+          <option value="sell">I want to Sell my car</option>
+          <option value="trade">Trade in for another car</option>
+        </select>
+      </div>
+      <button class="btn" type="submit">Get My Quote</button>
+      <p class="status" id="quoteStatus" role="status"></p>
+    </form>
+  </section>
+
+  <section class="section alt" id="about">
+    <h2>About AutoNest Motors</h2>
+    <p class="sub wide">AutoNest Motors is a car trading company built on one idea: buying and selling a car should be honest, quick and stress-free. We buy cars from owners, inspect and refurbish them, and sell them to new owners at transparent prices.</p>
+    <div class="features">
+      <div><h4>Transparent pricing</h4><p>No hidden charges, ever.</p></div>
+      <div><h4>Quality checked</h4><p>150-point inspection on every car.</p></div>
+      <div><h4>Easy paperwork</h4><p>RC transfer and insurance handled.</p></div>
+      <div><h4>Finance help</h4><p>Easy EMI options available.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p class="sub">Questions about a car? Send us a message.</p>
+    <form class="form" id="contactForm" novalidate>
+      <div class="row">
+        <input name="name" placeholder="Name" required />
+        <input name="email" type="email" placeholder="Email" required />
+      </div>
+      <textarea name="message" rows="4" placeholder="Message" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+      <p class="status" id="contactStatus" role="status"></p>
+    </form>
+    <p class="muted center">Open Mon-Sat, 10 AM - 7 PM &middot; Email: hello@autonestmotors.example</p>
+  </section>
+
+  <footer>&copy; AutoNest Motors. All rights reserved.</footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box">
+      <h3 id="modalTitle">Request Test Drive</h3>
+      <input id="modalPhone" type="tel" placeholder="Your phone number" />
+      <div class="row">
+        <button class="btn" id="modalSubmit">Request Test Drive</button>
+        <button class="btn btn-outline dark" id="modalClose">Close</button>
+      </div>
+      <p class="status" id="modalStatus" role="status"></p>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
